@@ -32,6 +32,10 @@ pyinstaller --onefile --windowed --name "OSC_Simulator" --icon=osc_icon.ico --ad
 
 The exe will be in the `dist/` folder.
 
+## Credits
+
+**gz.oscsimulator**
+
 ## License
 
 MIT

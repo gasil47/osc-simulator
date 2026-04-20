@@ -1,0 +1,9 @@
+build/
+dist/
+dist2/
+__pycache__/
+*.pyc
+*.spec
+create_icon.py
+.claude/
+dist3/
